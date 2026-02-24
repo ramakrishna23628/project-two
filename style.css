@@ -1,0 +1,559 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  background-image: url("bg2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  height: 100vh;
+  overflow-x: hidden;
+  }
+
+
+/* smooth scrolling */ 
+.section {
+  scroll-margin-top: 80px; /* adjust to navbar height */
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    
+     
+
+    
+
+    /* Navbar */
+    nav {
+      background-color: #222;
+      padding: 30px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0px;
+      font-size: 20px;
+    }
+
+    nav h1 {
+      color: #fff;
+      font-size: 50px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* Image Container */
+    .hero {
+      position: relative;
+      width: 1400%;
+      max-width: 1500px;
+      height: 370px;
+      margin: 10px auto;
+      border-radius: 10px;
+      overflow: hidden;
+      filter: brightness(0.9)
+      contrast(1.1);
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* FULL COVER */
+    }
+
+    /* Overlay */
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.01);
+      display: flex;
+      flex-direction: column;
+      justify-content: center; /* CENTER VERTICALLY */
+      align-items: center;     /* CENTER HORIZONTALLY */
+      text-align: center;
+      color: #ffffff;
+      padding: 20px;
+    }
+
+    .overlay h3 {
+      font-size: 50px;
+      margin-bottom: 10px;
+      text-align: center;
+      padding-right: 120px;
+    }
+
+    .overlay h4{
+      font-size: 25px;
+      padding-right: 50px;
+
+    }
+
+    .overlay p {
+      font-size: 25px;
+      max-width: 600px;
+      margin-bottom: 20px;
+      padding-right: 50px;
+      text-align: center;
+      filter: brightness(5.0);
+    }
+
+    .overlay button {
+      padding: 12px;
+      padding-left: 50px;
+      padding-right: 40px;
+      font-size: 18px;
+      border: none;
+      border-radius: 50px;
+      background-color: #3a9207f5;
+      color: #fff;
+      cursor: pointer;
+      margin-right: 90px;
+     
+      display: flex;
+      
+      align-items: center;
+      justify-content: center;
+     
+    }
+
+    .overlay button:hover {
+      background-color: #0056b3;
+    }
+
+
+
+/*3 cards css*/
+  
+        /* Card Container */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap:15px;
+            margin-left: 80px;
+            margin-right: 80px;
+            
+        }
+
+        /* Card */
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+
+
+
+        /* Image Wrapper */
+        .card-image {
+            overflow: hidden;
+            height: 200px;
+        }
+
+        /* Image */
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        /* Zoom Effect */
+        .card:hover .card-image img {
+            transform: scale(1.2);
+        }
+
+        /* Card Content */
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+
+
+        .middle-text {
+         margin: 30px 0;       /* space above and below this text */
+         text-align: center;   /* center the text */
+         font-family: sans-serif;
+
+        }
+
+        .middle-text h2{
+          color: #fff;
+          font-size: 40px;
+        }
+        
+
+/*3 cards css completed*/ 
+
+
+
+
+
+/* contact us */
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+
+
+/* Center everything */
+.page-center {
+  display: flex;
+  justify-content: center;
+  height: 10vh;
+  align-items: center;
+ 
+  margin: 80px;
+  padding: 0px;
+}
+
+/* Form styling */
+.contact-form {
+  text-align: center;
+  color:#fff;
+  margin-top: 0px;
+  
+  
+}
+
+.contact-form h2 {
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+/* Inputs in same row */
+.form-row {
+  display: flex;
+  gap: 10px;
+  padding: 0px;
+}
+
+.form-row input {
+  padding: 6px 20px;
+  width: 180px;
+  
+}
+
+.form-row button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* your msg */
+
+.message-box {
+  width: 50%;
+  max-width: 1200px;
+  margin-bottom: 10px;
+  margin-top: 1px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  color: #fff;
+}
+.message-box h2{
+  padding-top: 20px;
+}
+
+.message-box textarea {
+  width: 100%;
+  height: 120px;
+}
+
+.btn-submit{
+  padding: 13px 20px;
+  border-radius: 20px;
+  border: #222;
+  background-color: #3ea105f5;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+      background-color: #1b83f1;
+       
+    }
+
+
+/* gallery */
+* {
+margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.gallery-section {
+max-width: 1000px;
+margin: 0px auto;
+padding: 20px;
+text-align: center;
+
+}
+
+
+.gallery-section h1 {
+margin-bottom: 30px;
+margin-bottom: 10px;
+font-size: 32px;
+color:#fff;
+}
+
+
+.gallery-row {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 20px;
+flex-wrap: nowrap; /* keeps images in ONE line */
+}
+
+
+@media (max-width: 900px) {
+.gallery-row {
+flex-wrap: wrap; /* stack on small screens */
+}
+}
+
+
+.gallery-row img {
+width: 300px;
+height: 200px;
+object-fit: cover;
+border-radius: 10px;
+cursor: pointer;
+transition: transform 0.3s ease;
+}
+
+
+.gallery-row img:hover {
+transform: scale(1.05);
+}
+/* galley css complted */
+
+
+
+
+/* reservation form */
+
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 5px;
+  color:#fff;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  /* color: #555; */
+  color:#fff;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  color:#fff;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+input:focus {
+  outline: none;
+  border-color: #f39c12;
+}
+
+.btn {
+  background-color: #f39c12;
+  color: #fff;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #e68a00;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}
+
+
+
+/* footer */
+
+
+
+footer {
+  background-color: #2f343a;
+  color: #ffffff;
+  padding: 60px 40px 30px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  
+}
+
+.footer-section h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-section p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #e0e0e0;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #f4b400;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 15px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #f4b400;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+@media (max-width: 600px) {
+  footer {
+    padding: 40px 20px 20px;
+  }
+}
+
+
+
+
+
+
+/* smooth scrolling */
+
+
+
+
+
+
+  
+ 
+
+
+
+

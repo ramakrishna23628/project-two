@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurent-web page1</title>
+
+<!-- link css files -->
+
+  <link rel="stylesheet"
+   href="style.css">
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <h1>Foodie</h1>
+    <ul>
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#About us">About us</a></li>
+      <li><a href="#Menu">Menu</a></li>
+      <li><a href="#Contact">Contact</a></li>
+      <li><a href="#Gallery">Gallery</a></li>
+      <li><a href="#Reservations">Reservations</a></li>
+
+    </ul>
+  </nav>
+
+  <!-- Image with Centered Text -->
+    <section id="Home" class="section"></section>
+  <div class="hero">
+    <img src="restaurent1a.jpg" alt="Background Image" />
+
+    <div class="overlay">
+      <h3>Welcome to our restaurent</h3>
+       <h4>This is a good place to eat like heaven</h4>
+      <p>
+        There is a best restaurent in the world.That is our Restaurent.
+      </p>
+      <button onclick="showAlert()">Let's start </button>
+    </div>
+  </div>
+  
+
+<br>
+<section id="About us" class="section">
+
+<div class="hero">
+    <img src="restuarent1.1.jpg" alt="Background Image" />
+
+    <div class="overlay">
+      <h3>About us</h3>
+    
+      <p>
+        Our restaurant is a place where passion for food comes alive. We serve gourmet dishes, with fresh ingredients, crafted to perfection. Join us for an unforgettable dining experience!
+      </p>
+      
+    </div>
+  </div>
+
+
+<!-- text between images -->
+
+<section class="about-top">
+  <!-- your big about us image + heading + paragraph -->
+</section>
+
+<section class="middle-text">
+  <h2>Featured Dishes</h2>
+
+</section>
+
+
+
+<section class="cards-section">
+  <!-- the 3 dish cards -->
+</section>
+
+
+  <!-- 3 cards container started -->
+     <section id="Menu" class="section"></section>
+<div class="card-container">
+
+    <div class="card">
+        <div class="card-image">
+            <img src="card1.jpg" alt="Card Image">
+        </div>
+        <div class="card-content">
+            <h3>Veg platter</h3>
+            <p> $30.5 </p>
+
+           
+
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-image">
+            <img src="card2.jpg" alt="Card Image">
+        </div>
+        <div class="card-content">
+            <h3>Burger & fries</h3>
+            <p> $20.5 </p>
+            
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-image">
+            <img src="card3.jpg" alt="Card Image">
+        </div>
+        <div class="card-content">
+            <h3>Grilled sandwiches</h3>
+            <p> $17.5 </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- 3 cards container completed -->
+
+
+<!-- new js deleted yourmsg name mail -->
+
+
+<!-- deleted -->
+
+
+<section id="Contact" class="section"></section>
+
+<!-- Contact form -->
+<div class="page-center">
+    <form class="contact-form">
+      <h2>Contact</h2>
+
+      <div class="form-row">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your gmail">
+      </div>
+    </form>
+  </div> 
+
+
+<!-- your msg -->
+
+<section id="Contact" class="section"></section>
+
+<div class="message-box">
+  <h2>Your Message</h2>
+  <textarea id="message"></textarea>
+  <br />
+  <button class="btn-submit" onclick="submitMessage()">Submit</button>
+   <p id="statusMsg"></p>
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- gallery -->
+<section id="Gallery" class="section"></section>
+
+<section class="gallery-section">
+     <h1>Gallery</h1>
+
+
+      <div class="gallery-row">
+         <img src="image4.jpg" alt="Image 4" />
+         <img src="image5.jpg" alt="Image 5" />
+         <img src="image6.jpg" alt="Image 6" />
+      </div>
+</section>
+
+
+
+
+
+<!-- reservation form -->
+<section id="Reservations" class="section"></section>
+
+<div class="container">
+    <h1>Make a Reservation</h1>
+    <p class="subtitle">To make a reservation, fill in your details below:</p>
+
+    <form id="reservationForm">
+      <div class="row">
+        <div class="field">
+          <label>Your Name</label>
+          <input type="text" placeholder="Your Name" required />
+        </div>
+
+        <div class="field">
+          <label>Your gmail</label>
+          <input type="gmail" placeholder="Your gmail" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Reservation Date</label>
+          <input type="date" required />
+        </div>
+
+        <div class="field">
+          <label>Reservation Time</label>
+          <input type="time" required />
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Book Now</button>
+    </form>
+  </div>
+
+
+
+  <!-- fooer -->
+
+ <footer>
+    <div class="footer-container">
+
+      <!-- About Us -->
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>
+          Welcome to Foodie, We create food with respect, passion, and perfection.
+           Our cooking style blends authentic flavors with exceptional taste, using fresh ingredients 
+           and time-honored techniques. Every dish is prepared with care to deliver a truly memorable experience.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#About us">About Us</a></li>
+          <li><a href="#Menu">Menu</a></li>
+          <li><a href="#Contact">Contact</a></li>
+          <li><a href="#Gallery">Gallery</a></li>
+          <li><a href="#Reservations">Reservations</a></li>
+        </ul>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook
+          <i class="fab fa-facebook-f"></i>
+          </a>
+          
+          <a  href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> Foodie. All rights reserved.
+    </div>
+  </footer>
+
+
+ 
+<!-- link js file -->
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
